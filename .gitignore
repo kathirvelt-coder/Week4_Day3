@@ -1,0 +1,19 @@
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Chroma databases
+chroma_db*/
+chroma_db_*/
+
+# Test cache
+.pytest_cache/
+
+# Generated output logs
+failure_output*.txt
+
+# Backup files
+failure_analysis_backup.py

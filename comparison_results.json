@@ -1,0 +1,25 @@
+{
+    "questions": [
+        "Who conducts New Employee Orientation?",
+        "What are the normal office hours?",
+        "What happens if an employee is absent for 3 consecutive days without notifying superiors or HR?",
+        "How should an employee raise a general workplace complaint?",
+        "Does the confidentiality obligation continue after employment ends?"
+    ],
+    "full_document": {
+        "method": "Full Document",
+        "answer": "Q1. The New Employee Orientation is typically conducted by the Human Resources Department of Amrita University. This department is responsible for training and informing new employees about the policies, procedures, and expectations of the organization.\n\nQ2. The normal office hours at Amrita University are not specified in the provided document. However, it is common for universities to have standard working hours, usually from 9 AM to 5 PM, Monday through Friday. Employees are expected to be present during these hours unless they have prior approval for a different schedule.\n\nQ3. If an employee is absent for 3 consecutive days without notifying superiors or HR, the university may take corrective action. According to the document, unacceptable behavior that does not lead to immediate dismissal may be dealt with in any of the following manners: oral reminder, written warning, decision-making paid leave/counseling session, or suspension pending investigation. The specific consequences would depend on the severity of the absence and the nature of the behavior.\n\nQ4. An employee should raise a general workplace complaint by first discussing the issue with their immediate supervisor. If the issue cannot be resolved at this level, the employee should contact the Human Resources Department. If the employee observes, learns of, or suspects a violation of the Standards of Conduct, they should immediately report the violation in accordance with the procedures outlined in the document.\n\nQ5. The confidentiality obligation does not continue after employment ends. The document states that any such action (including changes to policies) shall apply to existing as well as to future employees. This implies that confidentiality obligations are not extended to former employees.",
+        "time_seconds": 287.87,
+        "input_tokens": 2050,
+        "output_tokens": 321,
+        "total_tokens": 2371
+    },
+    "rag": {
+        "method": "RAG",
+        "answer": "Q1. Human Resources representative conducts New Employee Orientation.\n\nQ2. The normal office hours are from 0900 hours to 1700 hours.\n\nQ3. Absence from work for three (3) consecutive days without notifying the superiors or the Human Resources Department will be considered sufficient to initiate disciplinary action against the employee.\n\nQ4. Employees who have a job-related issue, question, or complaint should first discuss it with their immediate supervisor. If unresolved, they should contact the Human Resources Department. Observers, learners, or those in good faith suspecting a violation should immediately report it to the Director-Human Resources.\n\nQ5. Yes, the confidentiality obligation continues after employment ends. Employees are expected to maintain confidentiality even after quitting the University’s employment.",
+        "time_seconds": 159.63,
+        "input_tokens": 1931,
+        "output_tokens": 158,
+        "total_tokens": 2089
+    }
+}
